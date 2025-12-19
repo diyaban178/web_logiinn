@@ -1,0 +1,62 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.background{
+    width:100vw ;
+    height: 100vh;
+    background-color:rgba(2, 24, 2, 0.637) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    width: 25vw;
+    height: 60vh;
+}
+.container{
+    width: 50vw;
+    height:60vh ;
+    background-color: white;
+    display: flex;
+}
+.right{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.wood{
+    color: brown;
+}
+.btn{
+    background-color: brown;
+    color:white;
+    border-radius: 10px;
+    padding: 6px 10px;
+    margin-right: 40px;
+}
+.user{
+    margin-right: 100px;
+    
+    
+}
+.pass{
+    margin-right:100px ;
+}
+input{
+    padding: 4px 6px;
+    border: 1px solid rgb(114, 114, 114);
+    margin: 8px 0px;
+
+}
+.button_group{
+    width: 15w;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
